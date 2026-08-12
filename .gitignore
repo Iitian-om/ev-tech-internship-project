@@ -1,0 +1,87 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+android/
+ios/
+*.keystore
+
+# Gradle
+.gradle/
+build/
+
+# Metro bundler
+/packager-info.json
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Environment variables
+.env
+.env.*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# PM2
+pids/
+*.pid
+*.seed
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Build outputs
+dist/
+build/
+server/dist/
+
+# Expo cache and temp
+.cache/
+.tmp/
+
+# Socket files
+*.sock
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+OFFER LETTER.ink
+README.md 
+
+# Allow these for local testing (uncomment if needed)
+# !mobile/.env
+# !server/.env
+
